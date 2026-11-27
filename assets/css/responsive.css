@@ -1,0 +1,254 @@
+/* =========================================================
+   Responsive overrides
+   ========================================================= */
+
+@media (max-width: 991.98px) {
+  .main-navbar .navbar-brand {
+    max-width: 78%;
+  }
+
+  .brand-text .brand-name {
+    font-size: 0.88rem;
+  }
+
+  .brand-text .brand-sub {
+    font-size: 0.65rem;
+  }
+
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .main-navbar .navbar-collapse {
+    background: var(--white);
+    margin-top: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .main-navbar .nav-link.active::after {
+    display: none;
+  }
+
+  .main-navbar .btn-cta {
+    margin-top: 0.5rem;
+    display: inline-block;
+    text-align: center;
+  }
+
+  .home-hero {
+    min-height: auto;
+    padding: 3.5rem 0 3rem;
+    text-align: center;
+  }
+
+  .home-hero .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-hero .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual-card {
+    margin-top: 0.5rem;
+  }
+
+  .home-about-content,
+  .home-contact-info {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .about-preview-img,
+  .about-preview-img img {
+    min-height: 280px;
+  }
+
+  .home-map-wrap,
+  .home-map {
+    min-height: 280px;
+  }
+
+  .home-hours-panel {
+    padding: 1.5rem 1.15rem;
+  }
+
+  .benefit-card-eq {
+    min-height: 170px;
+  }
+
+  .service-block .media img {
+    min-height: 240px;
+  }
+
+  .service-block .body {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .service-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-cta {
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+  }
+
+  .services-cta .text-lg-end {
+    text-align: center !important;
+  }
+
+  .services-cta .justify-content-lg-end {
+    justify-content: center !important;
+  }
+
+  .about-preview-img img {
+    height: 280px;
+  }
+
+  .site-footer .legal-links {
+    margin-top: 0.75rem;
+  }
+
+  .site-footer .legal-links a {
+    margin-left: 0;
+    margin-right: 0.85rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .top-bar {
+    text-align: center;
+    font-size: 0.8rem;
+  }
+
+  .top-bar .ms-auto {
+    margin-left: 0 !important;
+    margin-top: 0.25rem;
+  }
+
+  .section {
+    padding: 3.25rem 0;
+  }
+
+  .page-hero {
+    padding: 3.5rem 0 2.5rem;
+  }
+
+  .contact-cta {
+    padding: 1.75rem;
+  }
+
+  .gallery-item .thumb,
+  .gallery-thumb {
+    height: 200px;
+  }
+
+  .team-photo img,
+  .about-photo img {
+    height: 220px;
+  }
+
+  .float-actions {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .float-btn {
+    width: 48px;
+    height: 48px;
+  }
+
+  .mw-lightbox .lb-prev {
+    left: 10px;
+  }
+
+  .mw-lightbox .lb-next {
+    right: 10px;
+  }
+
+  .policy-content {
+    padding: 1.5rem;
+  }
+
+  .contact-form-wrap {
+    padding: 1.35rem;
+  }
+
+  .contact-side-panel {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 1.35rem 1.15rem;
+  }
+
+  .contact-map-wrap,
+  .contact-map {
+    min-height: 300px;
+  }
+
+  .contact-card-eq {
+    min-height: 210px;
+  }
+
+  .contact-hours th,
+  .contact-hours td {
+    font-size: 0.88rem;
+  }
+
+  .about-intro-media {
+    min-height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .about-intro-content {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .about-intro-shop {
+    height: 160px;
+  }
+
+  .about-feature-eq {
+    min-height: 0;
+  }
+
+  .team-photo img,
+  .about-photo img {
+    height: 210px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .brand-text .brand-sub {
+    display: none;
+  }
+
+  .home-hero .hero-brand {
+    font-size: 1.65rem;
+  }
+
+  .hero-visual .logo-frame {
+    width: 220px;
+  }
+
+  .map-frame {
+    height: 260px;
+  }
+
+  .hours-table th,
+  .hours-table td {
+    padding: 0.7rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .float-btn.call {
+    display: none;
+  }
+}
